@@ -128,7 +128,7 @@ router.post("/", async (req, res) => {
 });
 
 // PUT /:id - Actualizar un estudiante por ID
-router.put("/:id", async (q, res) => {
+router.put("/:id", async (req, res) => {
     try {
         const { codigo_lista, estado } = req.body;
         const [result] = await pool.query(

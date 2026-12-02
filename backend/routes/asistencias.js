@@ -63,7 +63,7 @@ function crearTransportadorGmail() {
     });
 }
 
-function describirEstado(estadoBD) {
+export function describirEstado(estadoBD) {
     switch (estadoBD) {
         case "P":
             return "Presente (Asistió)";
